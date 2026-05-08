@@ -1,0 +1,4 @@
+# Embedding 配置
+model: default  # 使用确定性哈希向量；生产环境替换为真实 embedding 模型
+dimension: 768
+normalize: true

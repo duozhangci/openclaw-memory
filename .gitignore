@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+data/memory.json
+data/faiss_index.bin
+data/id_map.json
+.venv/
+*.egg-info/
